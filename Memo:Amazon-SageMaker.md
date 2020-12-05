@@ -9,4 +9,5 @@
 
 後から始める人が困らないように、使うシステムはなるべく単純なものにする。
 
-Jupyterを開くと最初に見えているフォルダは/home/ec2-user/SageMaker/
+- Jupyterを開くと最初に見えているフォルダは/home/ec2-user/SageMaker/
+- Docker Imageで使用するUbuntuのバージョンが16.04だとエラーを吐く
